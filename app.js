@@ -58,12 +58,12 @@ function showHome() {
 
 /* ===== 1주차 필수 앱 설치 카드 ===== */
 const INSTALL_APPS = [
-  { ico: "🌐", name: "크롬", en: "Chrome",
-    a: "https://play.google.com/store/apps/details?id=com.android.chrome",
-    i: "https://apps.apple.com/kr/app/google-chrome/id535886823" },
   { ico: "💬", name: "챗지피티", en: "ChatGPT",
     a: "https://play.google.com/store/apps/details?id=com.openai.chatgpt",
     i: "https://apps.apple.com/kr/app/openai-chatgpt/id6448311069" },
+  { ico: "🌐", name: "크롬", en: "Chrome",
+    a: "https://play.google.com/store/apps/details?id=com.android.chrome",
+    i: "https://apps.apple.com/kr/app/google-chrome/id535886823" },
   { ico: "🎵", name: "수노", en: "Suno",
     a: "https://play.google.com/store/apps/details?id=com.suno.android",
     i: "https://apps.apple.com/kr/app/suno-ai-songs/id6480136315" }
